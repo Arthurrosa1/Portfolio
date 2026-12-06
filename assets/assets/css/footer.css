@@ -2,9 +2,9 @@ footer {
     background: var(--footer-bg);
     color: var(--surface);
     text-align: center;
-    padding: 20px 10px;
-    margin-top: 6rem;
-    border-top: 4px solid var(--surface);
+    padding: 8px 10px;
+    margin-top: 0;
+    border-top: 3px solid var(--surface);
 }
 
 .footer-container {
@@ -13,17 +13,17 @@ footer {
 }
 
 .footer-container p {
-    margin: 5px 0;
-    font-size: 14px;
+    margin: 2px 0;
+    font-size: 12px;
 }
 
 .social-links {
-    margin-top: 10px;
+    margin-top: 2px;
 }
 
 .social-links a {
     display: inline-block;
-    margin: 0 10px;
+    margin: 0 6px;
     text-decoration: none;
     transition: transform .2s;
 }
@@ -35,10 +35,10 @@ footer {
 .insta,
 .linkedin,
 .github2 {
-    width: 40px;
-    height: 40px;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    width: 28px;
+    height: 28px;
+    margin-top: 4px;
+    margin-bottom: 4px;
     margin-right: 0px;
 }
 
@@ -46,5 +46,5 @@ footer {
 .github2 {
     background-color: var(--surface);
     border-radius: 50%;
-    padding: 7px;
+    padding: 5px;
 }

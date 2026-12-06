@@ -1,73 +1,22 @@
-/* Mascote em forma de faísca pulando de um lado ao outro da tela */
-.claude-walker {
-    --size: 56px;
-    position: fixed;
-    left: 0;
-    bottom: 12px;
-    width: var(--size);
-    height: var(--size);
-    z-index: 50;
-    pointer-events: none;
-    animation: claude-walk 14s linear infinite;
+/* Mascote parado no canto inferior esquerdo, logo acima do rodapé */
+.claude-corner {
+    display: flex;
+    align-items: flex-end;
+    gap: .5rem;
+    margin-top: 3rem;
+    padding: 0 1rem .5rem;
 }
 
-.claude-hop {
-    width: 100%;
-    height: 100%;
-    transform-origin: 50% 100%;
-    animation: claude-hop .7s ease-in-out infinite;
+.claude-corner img {
+    width: 48px;
+    height: 48px;
+    filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .3));
 }
 
-.claude-hop img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .35));
-    animation: claude-spin 2.8s linear infinite;
-}
-
-.claude-shadow {
-    position: absolute;
-    left: 50%;
-    bottom: -6px;
-    width: 60%;
-    height: 6px;
-    background: rgba(0, 0, 0, .3);
-    border-radius: 50%;
-    transform: translateX(-50%);
-    animation: claude-shadow .7s ease-in-out infinite;
-}
-
-/* vai até a direita, vira, volta até a esquerda, vira */
-@keyframes claude-walk {
-    0%      { transform: translateX(0) scaleX(1); }
-    49.99%  { transform: translateX(calc(100vw - var(--size))) scaleX(1); }
-    50%     { transform: translateX(calc(100vw - var(--size))) scaleX(-1); }
-    99.99%  { transform: translateX(0) scaleX(-1); }
-    100%    { transform: translateX(0) scaleX(1); }
-}
-
-@keyframes claude-hop {
-    0%, 100% { transform: translateY(0) scale(1.12, .88); }
-    15%      { transform: translateY(-8px) scale(.94, 1.06); }
-    50%      { transform: translateY(-46px) scale(1, 1); }
-    85%      { transform: translateY(-8px) scale(.94, 1.06); }
-}
-
-@keyframes claude-shadow {
-    0%, 100% { transform: translateX(-50%) scale(1); opacity: .5; }
-    50%      { transform: translateX(-50%) scale(.5); opacity: .2; }
-}
-
-@keyframes claude-spin {
-    to { transform: rotate(360deg); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .claude-walker,
-    .claude-hop,
-    .claude-hop img,
-    .claude-shadow {
-        animation: none;
-    }
+.claude-corner span {
+    color: var(--text);
+    font-size: .8rem;
+    font-weight: 600;
+    opacity: .85;
+    margin-bottom: .4rem;
 }
