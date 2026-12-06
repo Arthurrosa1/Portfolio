@@ -1,9 +1,8 @@
 {
   "name": "Arthur k Rosa",
   "photo": "https://avatars.githubusercontent.com/u/133408724?v=4",
-  "job": "Desenvolvedor Front-end",
+  "job": "Desenvolvedor Full-stack",
   "location": "São José - SC",
-  "phone": "(48) 98457-7127",
   "email": "arthurrosa3849@gmail.com",
   "skills": {
     "hardSkills": [
@@ -53,33 +52,35 @@
       }
     ],
     "softSkills": [
-      "Comunicação eficaz",
-      "Organização",
-      "Trabalho em equipe",
-      "Flexibilidade",
-      "Aprendizagem rápida"
+      "Pensamento analítico",
+      "Resolução de problemas"
     ]
   },
   "languages": [
     "Português BR (Nativo)",
-    "Inglês (Intermediário)",
+    "Inglês (Avançado)",
     "Espanhol (Básico)"
   ],
   "portfolio": [
     {
-      "name": "Pokedex Utilizando Html, CSS, JavaScript e consumindo dados de uma API",
-      "url": "https://github.com/Arthurrosa1/Pokedex",
+      "name": "Sistema Marmoraria - Sistema web desenvolvido com TypeScript e Python",
+      "url": "https://github.com/Arthurrosa1/SistemaMarmoraria",
       "github": true
     },
     {
-      "name": "Clone do Site Discord Utilizando Html e CSS",
-      "url": "https://github.com/Arthurrosa1/Clone-Discord",
+      "name": "Jogo Detona Ralph - Jogo desenvolvido com HTML, CSS e JavaScript",
+      "url": "https://github.com/Arthurrosa1/Jogo-Detona-Ralph",
       "github": true
     }
   ],
   "professionalExperience": [
     {
-      "name": "Estágiario de TI - PMSJ",
+      "name": "Desenvolvedor Full-stack - Defensoria Pública de SC",
+      "period": "2026 - Atual",
+      "description": "Desenvolvimento e manutenção de sistemas internos, atuando no front-end e no back-end, na construção de APIs e na modelagem e manutenção de bancos de dados."
+    },
+    {
+      "name": "Estagiário de TI - PMSJ",
       "period": "2023 - 2025",
       "description": "Auxiliei no desenvolvimento e manutenção do site da Fundação Educacional Municipal utilizando a ferramenta Wordpress. Também Contribuí no desenvolvimento de  um novo site da Fundação Educacional Municipal, aplicando tecnologias como React, HTML, CSS e JavaScript."
     }

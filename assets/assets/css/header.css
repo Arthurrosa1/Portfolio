@@ -81,11 +81,6 @@
     mask-image: url('../img/loc.png');
 }
 
-.info p.phone::before {
-    -webkit-mask-image: url('../img/phone.png');
-    mask-image: url('../img/phone.png');
-}
-
 .info p.email::before {
     -webkit-mask-image: url('../img/email.png');
     mask-image: url('../img/email.png');
