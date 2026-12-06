@@ -1,22 +1,11 @@
-/* Mascote parado no canto inferior esquerdo, logo acima do rodapé */
+/* Ícone do Claude parado no canto inferior esquerdo, logo acima do rodapé */
 .claude-corner {
-    display: flex;
-    align-items: flex-end;
-    gap: .5rem;
-    margin-top: 3rem;
-    padding: 0 1rem .5rem;
+    margin-top: auto;
+    padding: 3rem 1rem .5rem;
 }
 
 .claude-corner img {
-    width: 48px;
-    height: 48px;
-    filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .3));
-}
-
-.claude-corner span {
-    color: var(--text);
-    font-size: .8rem;
-    font-weight: 600;
-    opacity: .85;
-    margin-bottom: .4rem;
+    display: block;
+    width: 40px;
+    height: 40px;
 }

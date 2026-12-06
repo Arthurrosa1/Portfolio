@@ -18,6 +18,9 @@
 body {
     background-color: var(--page-bg);
     color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 a {
@@ -72,6 +75,7 @@ h3 {
 
 @media only screen and (min-width: 768px) {
     .main {
+        width: calc(100% - 4rem);
         max-width: 1024px;
         margin: 2rem auto;
         padding: 2rem;

@@ -18,12 +18,16 @@ footer {
 }
 
 .social-links {
-    margin-top: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 4px;
 }
 
 .social-links a {
-    display: inline-block;
-    margin: 0 6px;
+    display: inline-flex;
+    margin: 0;
     text-decoration: none;
     transition: transform .2s;
 }
@@ -35,11 +39,10 @@ footer {
 .insta,
 .linkedin,
 .github2 {
+    display: block;
     width: 28px;
     height: 28px;
-    margin-top: 4px;
-    margin-bottom: 4px;
-    margin-right: 0px;
+    margin: 0;
 }
 
 /* GitHub (ícone branco) em círculo verde para aparecer no rodapé branco */
