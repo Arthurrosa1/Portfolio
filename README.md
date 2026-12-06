@@ -17,20 +17,3 @@
 <div align="center">
 🌎 Acesse o meu Portfolio Atualizado: https://arthurrosa1.github.io/Portfolio
 </div>
-
----
-
-## 📂 Sobre este portfólio
-
-Página pessoal feita com **HTML, CSS e JavaScript puro**, com tema verde e branco. As informações (skills, idiomas, projetos e experiências) são carregadas do arquivo [`data/profile.json`](data/profile.json), então para atualizar o conteúdo basta editar esse arquivo.
-
-### Projetos em destaque
-
-- [Sistema Marmoraria](https://github.com/Arthurrosa1/SistemaMarmoraria): sistema web desenvolvido com TypeScript e Python
-- [Jogo Detona Ralph](https://github.com/Arthurrosa1/Jogo-Detona-Ralph): jogo desenvolvido com HTML, CSS e JavaScript
-
-### Como rodar localmente
-
-Abra a pasta do projeto com um servidor local (por exemplo, a extensão **Live Server** do VS Code) e acesse `http://localhost:5500`.
-
-> É preciso usar um servidor: abrindo o `index.html` direto pelo navegador, o `profile.json` não é carregado.
