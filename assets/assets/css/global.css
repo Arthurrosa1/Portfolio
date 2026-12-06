@@ -1,29 +1,47 @@
+:root {
+    --green: #16a34a;
+    --green-dark: #166534;
+    --green-darker: #14532d;
+    --green-light: #dcfce7;
+    --green-soft: #f0fdf4;
+    --white: #ffffff;
+    --text: #1f2937;
+    --text-muted: #4b5563;
+}
+
 * {
     box-sizing: border-box;
     font-family: "Open Sans", sans-serif;
 }
 
-
 body {
-    background-color: black;
-    color: white;
+    background-color: var(--green-soft);
+    color: var(--text);
 }
 
 a {
-    color: white;
+    color: var(--green-dark);
     text-decoration: none;
+    transition: color .2s;
 }
 
 a:hover {
+    color: var(--green);
     text-decoration: underline;
 }
 
+h3 {
+    color: var(--green-dark);
+}
 
 .main {
-    padding: 1rem;
+    padding: 1.5rem;
     margin: 1rem;
-    border: 1px solid white;
-    border-radius: .5rem;
+    background-color: var(--white);
+    border: 1px solid var(--green-light);
+    border-top: 6px solid var(--green);
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(22, 101, 52, .12);
 }
 
 .main::before,
@@ -39,6 +57,7 @@ a:hover {
     width: 140vw;
     height: 100vh;
     z-index: -1;
+    opacity: .35;
 }
 
 .main::after {
@@ -50,11 +69,11 @@ a:hover {
     transform: rotate(180deg);
 }
 
-
 @media only screen and (min-width: 768px) {
     .main {
         max-width: 1024px;
-        margin: 1rem auto;
+        margin: 2rem auto;
+        padding: 2rem;
     }
 
     .main::before,

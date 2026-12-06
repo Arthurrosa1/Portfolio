@@ -3,15 +3,21 @@
     flex-direction: column;
     width: 100%;
     margin: 1rem 0;
-    border: 1px solid #fff;
+    background-color: var(--white);
+    border: 1px solid var(--green-light);
+    border-left: 4px solid var(--green);
     border-radius: 1rem;
+    overflow: hidden;
     transition: .25s;
 }
 
-.acordeon.open,
 .acordeon:hover {
-    background-color: #55569E;
-    border-color: #55569E;
+    border-color: var(--green);
+    box-shadow: 0 4px 14px rgba(22, 163, 74, .15);
+}
+
+.acordeon.open {
+    border-color: var(--green);
 }
 
 .acordeon .trigger {
@@ -23,8 +29,14 @@
     font-weight: 700;
     padding: 1rem 2rem;
     background-color: transparent;
-    color: #fff;
+    color: var(--green-dark);
     border: none;
+    transition: .25s;
+}
+
+.acordeon.open .trigger {
+    background-color: var(--green);
+    color: var(--white);
 }
 
 .acordeon .trigger h2 {
@@ -42,9 +54,9 @@
     display: inline-block;
     width: 1.5rem;
     height: 1.5rem;
-    background-repeat: no-repeat;
-    background-size: contain;
-    background-image: url('../img/arrow.png');
+    background-color: currentColor;
+    -webkit-mask: url('../img/arrow.png') no-repeat center / contain;
+    mask: url('../img/arrow.png') no-repeat center / contain;
     transition: .25s;
 }
 
@@ -61,7 +73,7 @@
 
 .acordeon.open .content {
     display: block;
-    padding: 0 1rem 1rem 2rem;
+    padding: 1rem 1rem 1rem 2rem;
     height: auto;
     opacity: 1;
 }

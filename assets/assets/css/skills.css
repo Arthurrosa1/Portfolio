@@ -30,9 +30,19 @@
     padding: 0;
 }
 
+.skills .personal ul {
+    list-style: none;
+    gap: .5rem;
+}
+
 .skills .personal ul li {
-    margin-left: 2rem;
-    padding: .5rem
+    padding: .4rem .9rem;
+    background-color: var(--green-light);
+    color: var(--green-dark);
+    border: 1px solid var(--green);
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: .9rem;
 }
 
 @media only screen and (min-width: 768px) {
