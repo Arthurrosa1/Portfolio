@@ -1,69 +1,117 @@
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, (c) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[c])
+}
 
 function updateProfileInfo(profileData) {
     const photo = document.getElementById('profile.photo')
     photo.src = profileData.photo
     photo.alt = profileData.name
 
-    const name = document.getElementById('profile.name')
-    name.innerText = profileData.name
-
-    const job = document.getElementById('profile.job')
-    job.innerText = profileData.job
-
-    const location = document.getElementById('profile.location')
-    location.innerText = profileData.location
+    document.getElementById('profile.name').innerText = profileData.name
+    document.getElementById('profile.job').innerText = profileData.job
+    document.getElementById('profile.location').innerText = profileData.location
 
     const email = document.getElementById('profile.email')
     email.innerText = profileData.email
     email.href = `mailto:${profileData.email}`
-}
 
-function updateSoftSkills(profileData) {
-    const softSkills = document.getElementById('profile.skills.softSkills')
-    softSkills.innerHTML = profileData.skills.softSkills.map(skill => `<li>${skill}</li>`).join('')
+    const contactEmail = document.getElementById('contact.email')
+    contactEmail.href = `mailto:${profileData.email}`
+    contactEmail.querySelector('small').innerText = profileData.email
 }
 
 function updateHardSkills(profileData) {
-    const hardSkills = document.getElementById('profile.skills.hardSkills')
-    hardSkills.innerHTML = profileData.skills.hardSkills.map(skill => `<li><img src="${skill.logo}" alt="${skill.name}" title="${skill.name}"></li>`).join('')
+    document.getElementById('profile.skills.hardSkills').innerHTML = profileData.skills.hardSkills
+        .map(skill => `
+            <div class="skill">
+                <img src="${escapeHTML(skill.logo)}" alt="${escapeHTML(skill.name)}">
+                <p>${escapeHTML(skill.name)}</p>
+            </div>
+        `).join('')
 }
 
-function updateLanguages(profileData) {
-    const languages = document.getElementById('profile.languages')
-    languages.innerHTML = profileData.languages.map(language => `<li>${language}</li>`).join('')
+function updateTags(id, items) {
+    document.getElementById(id).innerHTML = items
+        .map(item => `<li>${escapeHTML(item)}</li>`).join('')
 }
 
 function updatePortfolio(profileData) {
-    const portfolio = document.getElementById('profile.portfolio')
-    portfolio.innerHTML = profileData.portfolio.map(project => {
+    document.getElementById('profile.portfolio').innerHTML = profileData.portfolio.map(project => {
+        const [title, ...rest] = project.name.split(' - ')
+        const description = rest.join(' - ')
+        const icon = project.github ? 'ri-github-fill' : 'ri-code-s-slash-line'
+        const label = project.github ? 'Acessar repositório' : 'Acessar projeto'
+
         return `
-            <li>
-                <h3 ${project.github ? 'class="github"' : ''}>${project.name}</h3>
-                <a href="${project.url}" target="_blank">${project.url}</a>
-            </li>
+            <article class="project">
+                <div class="cover"><i class="${icon}"></i></div>
+                <div class="body">
+                    <h3>${escapeHTML(title)}</h3>
+                    <p>${escapeHTML(description)}</p>
+                    <a class="link" href="${escapeHTML(project.url)}" target="_blank" rel="noopener">
+                        ${label} <i class="ri-arrow-right-up-line"></i>
+                    </a>
+                </div>
+            </article>
         `
     }).join('')
 }
 
 function updateProfessionalExperience(profileData) {
-    const professionalExperience = document.getElementById('profile.professionalExperience')
-    professionalExperience.innerHTML = profileData.professionalExperience.map(experience => {
-        return `
+    document.getElementById('profile.professionalExperience').innerHTML = profileData.professionalExperience
+        .map(experience => `
             <li>
-                <h3 class="title">${experience.name}</h3>
-                <p class="period">${experience.period}</p>
-                <p>${experience.description}</p>
+                <h3>${escapeHTML(experience.name)}</h3>
+                <span class="period">${escapeHTML(experience.period)}</span>
+                <p>${escapeHTML(experience.description)}</p>
             </li>
-        `
-    }).join('')
+        `).join('')
 }
+
+function setupMenu() {
+    const toggle = document.querySelector('.menu-toggle')
+    const nav = document.querySelector('.nav')
+
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open')
+        toggle.setAttribute('aria-expanded', open)
+        toggle.querySelector('i').className = open ? 'ri-close-line' : 'ri-menu-line'
+    })
+
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+        nav.classList.remove('open')
+        toggle.setAttribute('aria-expanded', false)
+        toggle.querySelector('i').className = 'ri-menu-line'
+    }))
+}
+
+function setupScrollEffects() {
+    const sections = document.querySelectorAll('.reveal')
+    const links = document.querySelectorAll('.nav a')
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return
+            entry.target.classList.add('visible')
+            links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`))
+        })
+    }, { threshold: 0.2 })
+
+    sections.forEach(section => observer.observe(section))
+}
+
+document.getElementById('year').innerText = new Date().getFullYear()
+setupMenu()
+setupScrollEffects();
 
 (async () => {
     const profileData = await fetchProfileData()
     updateProfileInfo(profileData)
-    updateSoftSkills(profileData)
     updateHardSkills(profileData)
-    updateLanguages(profileData)
+    updateTags('profile.skills.softSkills', profileData.skills.softSkills)
+    updateTags('profile.languages', profileData.languages)
     updatePortfolio(profileData)
     updateProfessionalExperience(profileData)
 })()

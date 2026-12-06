@@ -4,131 +4,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio Arthur Kalbusch Rosa</title>
+    <title>Portfólio | Arthur Kalbusch Rosa - Desenvolvedor Full-stack</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap"
         rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
-        integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <link rel="stylesheet" href="assets/assets/css/global.css">
-    <link rel="stylesheet" href="assets/assets/css/header.css">
-    <link rel="stylesheet" href="assets/assets/css/acordeon.css">
-    <link rel="stylesheet" href="assets/assets/css/languages.css">
-    <link rel="stylesheet" href="assets/assets/css/portfolio.css">
-    <link rel="stylesheet" href="assets/assets/css/experience.css">
-    <link rel="stylesheet" href="assets/assets/css/skills.css">
-    <link rel="stylesheet" href="assets/assets/css/footer.css">
+    <link rel="stylesheet" href="assets/assets/css/style.css">
 </head>
 
 <body>
-    <main class="main">
-        <header class="header">
-            <img src="assets/assets/img/arthur.jpg" alt="Foto Arthur Kalbusch Rosa" class="photo" id="profile.photo">
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#sobre" class="brand">Arthur<span>.</span></a>
 
-            <h1 class="title">Olá, <br>eu sou <span id="profile.name">Carregando...</span></h1>
-
-            <div class="info">
-                <p class="job" id="profile.job">Carregando...</p>
-                <p class="loc" id="profile.location">Carregando...</p>
-                <p class="email">
-                    <a href="mailto:arthurrosa3849@gmail.com" id="profile.email">Carregando...</a>
-                </p>
-            </div>
-        </header>
-
-        <section class="acordeon open">
-            <button class="trigger" type="button">
-                <h2>Skills</h2>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <i class="ri-menu-line"></i>
             </button>
 
-            <div class="content">
-                <div class="skills">
-                    <section class="tools">
-                        <h3>Tecnologias:</h3>
-                        <ul id="profile.skills.hardSkills">
-                        </ul>
-                    </section>
+            <nav class="nav">
+                <a href="#sobre">Sobre</a>
+                <a href="#skills">Habilidades</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#contatos">Contatos</a>
+            </nav>
+        </div>
+    </header>
 
-                    <section class="personal">
-                        <h3>Habilidades Pessoais:</h3>
-                        <ul id="profile.skills.softSkills">
-                            <li>Comunicação eficaz</li>
-                            <li>Trabalho em equipe</li>
-                            <li>Organização</li>
-                            <li>Aprendizagem rápida</li>
-                        </ul>
-                    </section>
+    <main>
+        <section id="sobre" class="hero reveal">
+            <div class="container hero-inner">
+                <div class="intro">
+                    <p class="eyebrow">Olá, eu sou</p>
+                    <h1 id="profile.name">Arthur K Rosa</h1>
+                    <h2 class="job" id="profile.job">Desenvolvedor Full-stack</h2>
+
+                    <ul class="meta">
+                        <li><i class="ri-map-pin-line"></i><span id="profile.location">Florianópolis - SC</span></li>
+                        <li><i class="ri-mail-line"></i><a href="mailto:arthurrosa3849@gmail.com"
+                                id="profile.email">arthurrosa3849@gmail.com</a></li>
+                    </ul>
+
+                    <div class="actions">
+                        <a href="#contatos" class="btn btn-primary">Entrar em contato</a>
+                        <a href="https://github.com/Arthurrosa1" target="_blank" rel="noopener"
+                            class="btn btn-outline"><i class="ri-github-fill"></i> GitHub</a>
+                    </div>
+                </div>
+
+                <div class="profile">
+                    <img src="assets/assets/img/arthur.jpg" alt="Foto Arthur Kalbusch Rosa" id="profile.photo">
                 </div>
             </div>
         </section>
 
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2>Idiomas</h2>
-            </button>
+        <section id="skills" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Habilidades</h2>
 
-            <div class="content">
-                <ul class="languages" id="profile.languages">
-                    <li>Carregando...</li>
-                </ul>
+                <div class="cards-skills" id="profile.skills.hardSkills"></div>
+
+                <div class="subgrid">
+                    <div class="panel">
+                        <h3><i class="ri-user-heart-line"></i> Habilidades pessoais</h3>
+                        <ul class="tags" id="profile.skills.softSkills"></ul>
+                    </div>
+                    <div class="panel">
+                        <h3><i class="ri-translate-2"></i> Idiomas</h3>
+                        <ul class="tags" id="profile.languages"></ul>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2>Projetos</h2>
-            </button>
-
-            <div class="content">
-                <ul class="portfolio" id="profile.portfolio">
-                </ul>
+        <section id="projetos" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Projetos</h2>
+                <div class="cards-projects" id="profile.portfolio"></div>
             </div>
         </section>
 
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2>Experiência Profissional</h2>
-            </button>
-
-            <div class="content">
-                <ul class="experience" id="profile.professionalExperience">
-                </ul>
+        <section id="experiencia" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Experiência Profissional</h2>
+                <ol class="timeline" id="profile.professionalExperience"></ol>
             </div>
         </section>
 
+        <section id="contatos" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Contatos</h2>
 
+                <div class="contacts">
+                    <a class="contact" href="mailto:arthurrosa3849@gmail.com" id="contact.email">
+                        <span class="icon"><i class="ri-mail-line"></i></span>
+                        <strong>E-mail</strong>
+                        <small>arthurrosa3849@gmail.com</small>
+                    </a>
+                    <a class="contact" href="https://www.linkedin.com/in/arthurkalbuschrosa" target="_blank"
+                        rel="noopener">
+                        <span class="icon"><i class="ri-linkedin-fill"></i></span>
+                        <strong>LinkedIn</strong>
+                        <small>@arthurkalbuschrosa</small>
+                    </a>
+                    <a class="contact" href="https://github.com/Arthurrosa1" target="_blank" rel="noopener">
+                        <span class="icon"><i class="ri-github-fill"></i></span>
+                        <strong>GitHub</strong>
+                        <small>@Arthurrosa1</small>
+                    </a>
+                    <a class="contact" href="https://www.instagram.com/arthur.kr_" target="_blank" rel="noopener">
+                        <span class="icon"><i class="ri-instagram-line"></i></span>
+                        <strong>Instagram</strong>
+                        <small>@arthur.kr_</small>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-        <div class="footer-container">
-            <p>© 2025 Arthur K Rosa. Todos os direitos reservados.</p>
-            <div class="social-links">
-                <a href="https://www.instagram.com/arthur.kr_" target="_blank"><img
-                        src="assets/assets/img/social/instagram.svg"
-                        alt="Logo Instagram" class="insta"></a>
-                <a href="https://www.linkedin.com/in/arthurkalbuschrosa" target="_blank"> <img
-                        src="assets/assets/img/social/linkedin.svg" alt="Logo Linkedin"
-                        class="linkedin"></a>
-
-                <a href="https://github.com/Arthurrosa1" target="_blank"> <img
-                        src="assets/assets/img/github.png" alt="Logo gitHub"
-                        class="github2"></a>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© <span id="year">2026</span> Arthur K Rosa. Todos os direitos reservados.</p>
+            <div class="social">
+                <a href="https://www.instagram.com/arthur.kr_" target="_blank" rel="noopener" aria-label="Instagram"><i
+                        class="ri-instagram-line"></i></a>
+                <a href="https://www.linkedin.com/in/arthurkalbuschrosa" target="_blank" rel="noopener"
+                    aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                <a href="https://github.com/Arthurrosa1" target="_blank" rel="noopener" aria-label="GitHub"><i
+                        class="ri-github-fill"></i></a>
             </div>
         </div>
     </footer>
 
-    <script src="assets/assets/js/acordeon.js"></script>
     <script src="assets/assets/js/api.js"></script>
     <script src="assets/assets/js/main.js"></script>
 </body>
