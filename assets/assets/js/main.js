@@ -115,6 +115,26 @@ function setupMenu() {
     }))
 }
 
+function setupThemeToggle() {
+    const root = document.documentElement
+    const toggle = document.querySelector('.theme-toggle')
+    const icon = toggle.querySelector('i')
+
+    const apply = (theme) => {
+        root.dataset.theme = theme
+        icon.className = theme === 'dark' ? 'ri-sun-line' : 'ri-moon-line'
+        toggle.setAttribute('aria-label', theme === 'dark' ? 'Ativar modo claro' : 'Ativar modo escuro')
+    }
+
+    apply(root.dataset.theme || 'light')
+
+    toggle.addEventListener('click', () => {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark'
+        localStorage.setItem('theme', next)
+        apply(next)
+    })
+}
+
 function setupScrollEffects() {
     const sections = document.querySelectorAll('.reveal')
     const observer = new IntersectionObserver((entries) => {
@@ -130,6 +150,7 @@ function setupScrollEffects() {
 
 document.getElementById('year').innerText = new Date().getFullYear()
 setupMenu()
+setupThemeToggle()
 setupScrollEffects();
 
 (async () => {

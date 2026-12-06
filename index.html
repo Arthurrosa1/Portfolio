@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio | Arthur Kalbusch Rosa - Desenvolvedor Full-stack</title>
+    <title>Portfólio | Arthur Rosa - Desenvolvedor Full-stack</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +13,13 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/assets/css/style.css">
+    <script>
+        (() => {
+            const saved = localStorage.getItem('theme')
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+            document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light')
+        })()
+    </script>
 </head>
 
 <body>
@@ -29,6 +36,10 @@
                 <a href="#certificacoes" title="Certificações" aria-label="Certificações"><i class="ri-award-line"></i><span>Certificações</span></a>
                 <a href="#contatos" title="Contatos" aria-label="Contatos"><i class="ri-mail-send-line"></i><span>Contatos</span></a>
             </nav>
+
+            <button class="theme-toggle" type="button" aria-label="Alternar modo escuro" title="Alternar tema">
+                <i class="ri-moon-line"></i>
+            </button>
         </div>
     </header>
 
@@ -37,7 +48,7 @@
             <div class="container hero-inner">
                 <div class="intro">
                     <p class="eyebrow">Olá, eu sou</p>
-                    <h1 id="profile.name">Arthur K Rosa</h1>
+                    <h1 id="profile.name">Arthur Rosa</h1>
                     <h2 class="job" id="profile.job">Desenvolvedor Full-stack</h2>
 
                     <ul class="meta">
@@ -54,7 +65,7 @@
                 </div>
 
                 <div class="profile">
-                    <img src="assets/assets/img/arthur.png" alt="Foto Arthur Kalbusch Rosa" id="profile.photo">
+                    <img src="assets/assets/img/arthur.png" alt="Foto Arthur Rosa" id="profile.photo">
                 </div>
             </div>
         </section>
@@ -139,7 +150,7 @@
 
     <footer class="footer">
         <div class="container footer-inner">
-            <p>© <span id="year">2026</span> Arthur K Rosa. Todos os direitos reservados.</p>
+            <p>© <span id="year">2026</span> Arthur Rosa. Todos os direitos reservados.</p>
             <div class="social">
                 <a href="https://www.instagram.com/arthur.kr_" target="_blank" rel="noopener" aria-label="Instagram"><i
                         class="ri-instagram-line"></i></a>
