@@ -22,6 +22,32 @@ function updateProfileInfo(profileData) {
     contactEmail.querySelector('small').innerText = profileData.email
 }
 
+function updateAbout(profileData) {
+    document.getElementById('profile.about').innerHTML = (profileData.about || [])
+        .map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join('')
+}
+
+function updateCertifications(profileData) {
+    const certifications = profileData.certifications || []
+    const container = document.getElementById('profile.certifications')
+
+    if (!certifications.length) {
+        container.innerHTML = '<p class="empty">Em breve.</p>'
+        return
+    }
+
+    container.innerHTML = certifications.map(cert => `
+        <article class="cert">
+            <span class="icon"><i class="ri-award-line"></i></span>
+            <div>
+                <h3>${escapeHTML(cert.name)}</h3>
+                <p>${escapeHTML([cert.issuer, cert.year].filter(Boolean).join(' · '))}</p>
+                ${cert.url ? `<a class="link" href="${escapeHTML(cert.url)}" target="_blank" rel="noopener">Ver certificado <i class="ri-arrow-right-up-line"></i></a>` : ''}
+            </div>
+        </article>
+    `).join('')
+}
+
 function updateHardSkills(profileData) {
     document.getElementById('profile.skills.hardSkills').innerHTML = profileData.skills.hardSkills
         .map(skill => `
@@ -71,31 +97,20 @@ function updateProfessionalExperience(profileData) {
 }
 
 function setupMenu() {
-    const toggle = document.querySelector('.menu-toggle')
-    const nav = document.querySelector('.nav')
+    const links = document.querySelectorAll('.nav a')
 
-    toggle.addEventListener('click', () => {
-        const open = nav.classList.toggle('open')
-        toggle.setAttribute('aria-expanded', open)
-        toggle.querySelector('i').className = open ? 'ri-close-line' : 'ri-menu-line'
-    })
-
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-        nav.classList.remove('open')
-        toggle.setAttribute('aria-expanded', false)
-        toggle.querySelector('i').className = 'ri-menu-line'
+    links.forEach(link => link.addEventListener('click', () => {
+        links.forEach(other => other.classList.toggle('active', other === link))
     }))
 }
 
 function setupScrollEffects() {
     const sections = document.querySelectorAll('.reveal')
-    const links = document.querySelectorAll('.nav a')
-
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return
             entry.target.classList.add('visible')
-            links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`))
+            observer.unobserve(entry.target)
         })
     }, { threshold: 0.2 })
 
@@ -109,9 +124,11 @@ setupScrollEffects();
 (async () => {
     const profileData = await fetchProfileData()
     updateProfileInfo(profileData)
+    updateAbout(profileData)
     updateHardSkills(profileData)
     updateTags('profile.skills.softSkills', profileData.skills.softSkills)
     updateTags('profile.languages', profileData.languages)
     updatePortfolio(profileData)
     updateProfessionalExperience(profileData)
+    updateCertifications(profileData)
 })()

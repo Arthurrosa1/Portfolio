@@ -18,24 +18,22 @@
 <body>
     <header class="header">
         <div class="container header-inner">
-            <a href="#sobre" class="brand">Arthur<span>.</span></a>
-
-            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
-                <i class="ri-menu-line"></i>
-            </button>
+            <a href="#inicio" class="brand">Arthur<span>.</span></a>
 
             <nav class="nav">
-                <a href="#sobre">Sobre</a>
-                <a href="#skills">Habilidades</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#experiencia">Experiência</a>
-                <a href="#contatos">Contatos</a>
+                <a href="#inicio" title="Sobre" aria-label="Sobre"><i class="ri-home-4-line"></i><span>Sobre</span></a>
+                <a href="#sobre-mim" title="Sobre mim" aria-label="Sobre mim"><i class="ri-user-3-line"></i><span>Sobre mim</span></a>
+                <a href="#skills" title="Habilidades" aria-label="Habilidades"><i class="ri-code-s-slash-line"></i><span>Habilidades</span></a>
+                <a href="#projetos" title="Projetos" aria-label="Projetos"><i class="ri-folder-3-line"></i><span>Projetos</span></a>
+                <a href="#experiencia" title="Experiência" aria-label="Experiência"><i class="ri-briefcase-4-line"></i><span>Experiência</span></a>
+                <a href="#certificacoes" title="Certificações" aria-label="Certificações"><i class="ri-award-line"></i><span>Certificações</span></a>
+                <a href="#contatos" title="Contatos" aria-label="Contatos"><i class="ri-mail-send-line"></i><span>Contatos</span></a>
             </nav>
         </div>
     </header>
 
     <main>
-        <section id="sobre" class="hero reveal">
+        <section id="inicio" class="hero reveal">
             <div class="container hero-inner">
                 <div class="intro">
                     <p class="eyebrow">Olá, eu sou</p>
@@ -56,8 +54,15 @@
                 </div>
 
                 <div class="profile">
-                    <img src="assets/assets/img/arthur.jpg" alt="Foto Arthur Kalbusch Rosa" id="profile.photo">
+                    <img src="assets/assets/img/arthur.png" alt="Foto Arthur Kalbusch Rosa" id="profile.photo">
                 </div>
+            </div>
+        </section>
+
+        <section id="sobre-mim" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Sobre mim</h2>
+                <div class="about" id="profile.about"></div>
             </div>
         </section>
 
@@ -91,6 +96,13 @@
             <div class="container">
                 <h2 class="section-title">Experiência Profissional</h2>
                 <ol class="timeline" id="profile.professionalExperience"></ol>
+            </div>
+        </section>
+
+        <section id="certificacoes" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Certificações</h2>
+                <div class="cards-certs" id="profile.certifications"></div>
             </div>
         </section>
 

@@ -1,9 +1,13 @@
 {
   "name": "Arthur k Rosa",
-  "photo": "https://avatars.githubusercontent.com/u/133408724?v=4",
+  "photo": "assets/assets/img/arthur.png",
   "job": "Desenvolvedor Full-stack",
   "location": "Florianópolis - SC",
   "email": "arthurrosa3849@gmail.com",
+  "about": [
+    "Sou desenvolvedor Full-stack em Florianópolis - SC e atuo no front-end e no back-end: construo interfaces, desenvolvo APIs e modelo e mantenho bancos de dados.",
+    "Trabalho principalmente com HTML, CSS, JavaScript, TypeScript, React, PHP, Laravel, Python, PostgreSQL e Docker. Sou apaixonado por tecnologia e aprendizado contínuo, e gosto de criar soluções digitais que resolvem problemas reais."
+  ],
   "skills": {
     "hardSkills": [
       {
@@ -83,6 +87,38 @@
       "name": "Estagiário de TI - PMSJ",
       "period": "2023 - 2025",
       "description": "Auxiliei no desenvolvimento e manutenção do site da Fundação Educacional Municipal utilizando a ferramenta Wordpress. Também Contribuí no desenvolvimento de  um novo site da Fundação Educacional Municipal, aplicando tecnologias como React, HTML, CSS e JavaScript."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HTML",
+      "issuer": "DIO",
+      "year": "2025",
+      "url": "https://lnkd.in/p/dUsKTZ-e"
+    },
+    {
+      "name": "CSS",
+      "issuer": "DIO",
+      "year": "2025",
+      "url": "https://lnkd.in/p/dQp7PzjJ"
+    },
+    {
+      "name": "JavaScript",
+      "issuer": "DIO",
+      "year": "2025",
+      "url": "https://lnkd.in/p/dnCcgFxx"
+    },
+    {
+      "name": "Front-end",
+      "issuer": "DIO / Ri Happy",
+      "year": "2026",
+      "url": "https://lnkd.in/p/dRrsQ53q"
+    },
+    {
+      "name": "Git e GitHub",
+      "issuer": "DIO",
+      "year": "2026",
+      "url": "https://hermes.dio.me/certificates/SNQCEAGU.pdf"
     }
   ]
 }
