@@ -83,44 +83,67 @@
     {
       "name": "Desenvolvedor Full-stack - Defensoria Pública de SC",
       "period": "2026 - Atual",
-      "description": "Desenvolvimento e manutenção de sistemas internos, atuando no front-end e no back-end, na construção de APIs e na modelagem e manutenção de bancos de dados."
+      "description": "Desenvolvo e mantenho sistemas internos, atuando no front-end e no back-end: construo APIs, modelo e mantenho bancos de dados e implemento novas funcionalidades.",
+      "logo": "assets/assets/img/experience/defensoria-sc.png"
     },
     {
-      "name": "Estagiário de TI - PMSJ",
+      "name": "Estagiário de TI - Prefeitura de São José",
       "period": "2023 - 2025",
-      "description": "Auxiliei no desenvolvimento e manutenção do site da Fundação Educacional Municipal utilizando a ferramenta Wordpress. Também Contribuí no desenvolvimento de  um novo site da Fundação Educacional Municipal, aplicando tecnologias como React, HTML, CSS e JavaScript."
+      "description": "Atuei no desenvolvimento e na manutenção do site da Fundação Educacional Municipal em WordPress e participei da criação do novo site da Fundação com React, HTML, CSS e JavaScript.",
+      "logo": "assets/assets/img/experience/prefeitura-sao-jose.png"
     }
   ],
   "certifications": [
     {
+      "name": "Pós-graduação em Engenharia de Software",
+      "issuer": "Estácio",
+      "year": "2026",
+      "url": "https://www.linkedin.com/in/arthurkalbuschrosa/",
+      "linkLabel": "Ver no LinkedIn",
+      "logo": "assets/assets/img/certs/estacio-simbolo.svg"
+    },
+    {
+      "name": "Análise e Desenvolvimento de Sistemas",
+      "issuer": "Estácio",
+      "year": "2025",
+      "url": "https://www.linkedin.com/in/arthurkalbuschrosa/",
+      "linkLabel": "Ver no LinkedIn",
+      "logo": "assets/assets/img/certs/estacio-simbolo.svg"
+    },
+    {
       "name": "HTML",
       "issuer": "DIO",
       "year": "2025",
-      "url": "https://lnkd.in/p/dUsKTZ-e"
+      "url": "https://lnkd.in/p/dUsKTZ-e",
+      "logo": "assets/assets/img/certs/dio.png"
     },
     {
       "name": "CSS",
       "issuer": "DIO",
       "year": "2025",
-      "url": "https://lnkd.in/p/dQp7PzjJ"
+      "url": "https://lnkd.in/p/dQp7PzjJ",
+      "logo": "assets/assets/img/certs/dio.png"
     },
     {
       "name": "JavaScript",
       "issuer": "DIO",
       "year": "2025",
-      "url": "https://lnkd.in/p/dnCcgFxx"
+      "url": "https://lnkd.in/p/dnCcgFxx",
+      "logo": "assets/assets/img/certs/dio.png"
     },
     {
       "name": "Front-end",
       "issuer": "DIO / Ri Happy",
       "year": "2026",
-      "url": "https://lnkd.in/p/dRrsQ53q"
+      "url": "https://lnkd.in/p/dRrsQ53q",
+      "logo": "assets/assets/img/certs/dio.png"
     },
     {
       "name": "Git e GitHub",
       "issuer": "DIO",
       "year": "2026",
-      "url": "https://hermes.dio.me/certificates/SNQCEAGU.pdf"
+      "url": "https://hermes.dio.me/certificates/SNQCEAGU.pdf",
+      "logo": "assets/assets/img/certs/dio.png"
     }
   ]
 }

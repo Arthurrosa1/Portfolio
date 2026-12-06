@@ -38,11 +38,13 @@ function updateCertifications(profileData) {
 
     container.innerHTML = certifications.map(cert => `
         <article class="cert">
-            <span class="icon"><i class="ri-award-line"></i></span>
-            <div>
+            ${cert.logo
+                ? `<span class="logo"><img src="${escapeHTML(cert.logo)}" alt="Logo ${escapeHTML(cert.issuer)}"></span>`
+                : '<span class="icon"><i class="ri-award-line"></i></span>'}
+            <div class="cert-body">
                 <h3>${escapeHTML(cert.name)}</h3>
                 <p>${escapeHTML([cert.issuer, cert.year].filter(Boolean).join(' · '))}</p>
-                ${cert.url ? `<a class="link" href="${escapeHTML(cert.url)}" target="_blank" rel="noopener">Ver certificado <i class="ri-arrow-right-up-line"></i></a>` : ''}
+                ${cert.url ? `<a class="link" href="${escapeHTML(cert.url)}" target="_blank" rel="noopener">${escapeHTML(cert.linkLabel || 'Ver certificado')} <i class="ri-arrow-right-up-line"></i></a>` : ''}
             </div>
         </article>
     `).join('')
@@ -93,8 +95,13 @@ function updateProfessionalExperience(profileData) {
     document.getElementById('profile.professionalExperience').innerHTML = profileData.professionalExperience
         .map(experience => `
             <li>
-                <h3>${escapeHTML(experience.name)}</h3>
-                <span class="period">${escapeHTML(experience.period)}</span>
+                <div class="exp-head">
+                    ${experience.logo ? `<span class="exp-logo"><img src="${escapeHTML(experience.logo)}" alt=""></span>` : ''}
+                    <div>
+                        <h3>${escapeHTML(experience.name)}</h3>
+                        <span class="period">${escapeHTML(experience.period)}</span>
+                    </div>
+                </div>
                 <p>${escapeHTML(experience.description)}</p>
             </li>
         `).join('')
