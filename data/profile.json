@@ -9,47 +9,47 @@
     "hardSkills": [
       {
         "name": "HTML5",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg"
+        "logo": "assets/assets/img/skills/html5.svg"
       },
       {
         "name": "CSS3",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg"
+        "logo": "assets/assets/img/skills/css3.svg"
       },
       {
         "name": "JavaScript",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg"
+        "logo": "assets/assets/img/skills/javascript.svg"
       },
       {
         "name": "TypeScript",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg"
+        "logo": "assets/assets/img/skills/typescript.svg"
       },
       {
         "name": "React",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg"
+        "logo": "assets/assets/img/skills/react.svg"
       },
       {
         "name": "Bootstrap",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg"
+        "logo": "assets/assets/img/skills/bootstrap.svg"
       },
       {
         "name": "PHP",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg"
+        "logo": "assets/assets/img/skills/php.svg"
       },
       {
         "name": "Laravel",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg"
+        "logo": "assets/assets/img/skills/laravel.svg"
       },
       {
         "name": "Python",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg"
+        "logo": "assets/assets/img/skills/python.svg"
       },
       {
         "name": "PostgreSQL",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg"
+        "logo": "assets/assets/img/skills/postgresql.svg"
       },
       {
         "name": "Docker",
-        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg"
+        "logo": "assets/assets/img/skills/docker.svg"
       }
     ],
     "softSkills": [
