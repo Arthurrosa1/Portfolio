@@ -21,14 +21,14 @@
     display: inline-block;
     width: 1rem;
     height: 1rem;
-    background-color: var(--green);
+    background-color: var(--accent);
     -webkit-mask: url('../img/calendar.png') no-repeat center / contain;
     mask: url('../img/calendar.png') no-repeat center / contain;
     margin-right: .5rem;
 }
 .experience li {
     padding-left: 1rem;
-    border-left: 3px solid var(--green-light);
+    border-left: 3px solid var(--accent-soft);
 }
 
 .experience li .title {
@@ -36,7 +36,7 @@
 }
 
 .experience li .period {
-    color: var(--green);
+    color: var(--accent);
     font-weight: 600;
     margin: 0;
 }

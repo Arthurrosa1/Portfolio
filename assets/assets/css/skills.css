@@ -17,7 +17,10 @@
 .skills .tools ul li img {
     max-width: 50px;
     max-height: 50px;
-    margin: 0 .5rem;
+    margin: .25rem;
+    padding: .35rem;
+    background-color: #ffffff;
+    border-radius: .5rem;
 }
 
 .skills .personal ul {
@@ -37,9 +40,9 @@
 
 .skills .personal ul li {
     padding: .4rem .9rem;
-    background-color: var(--green-light);
-    color: var(--green-dark);
-    border: 1px solid var(--green);
+    background-color: var(--accent-soft);
+    color: var(--accent-strong);
+    border: 1px solid var(--accent);
     border-radius: 999px;
     font-weight: 600;
     font-size: .9rem;

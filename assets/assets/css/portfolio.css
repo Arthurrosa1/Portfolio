@@ -30,7 +30,7 @@
     display: inline-block;
     width: 1rem;
     height: 1rem;
-    background-color: var(--green);
+    background-color: var(--accent);
     -webkit-mask: url('../img/github.png') no-repeat center / contain;
     mask: url('../img/github.png') no-repeat center / contain;
     margin-right: .5rem;

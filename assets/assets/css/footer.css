@@ -1,10 +1,10 @@
 footer {
-    background: var(--green-darker);
-    color: var(--white);
+    background: var(--footer-bg);
+    color: var(--surface);
     text-align: center;
     padding: 20px 10px;
     margin-top: 6rem;
-    border-top: 4px solid var(--green);
+    border-top: 4px solid var(--surface);
 }
 
 .footer-container {

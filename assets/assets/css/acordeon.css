@@ -3,21 +3,21 @@
     flex-direction: column;
     width: 100%;
     margin: 1rem 0;
-    background-color: var(--white);
-    border: 1px solid var(--green-light);
-    border-left: 4px solid var(--green);
+    background-color: var(--surface);
+    border: 1px solid var(--accent-soft);
+    border-left: 4px solid var(--accent);
     border-radius: 1rem;
     overflow: hidden;
     transition: .25s;
 }
 
 .acordeon:hover {
-    border-color: var(--green);
-    box-shadow: 0 4px 14px rgba(22, 163, 74, .15);
+    border-color: var(--accent);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .2);
 }
 
 .acordeon.open {
-    border-color: var(--green);
+    border-color: var(--accent);
 }
 
 .acordeon .trigger {
@@ -29,14 +29,14 @@
     font-weight: 700;
     padding: 1rem 2rem;
     background-color: transparent;
-    color: var(--green-dark);
+    color: var(--accent-strong);
     border: none;
     transition: .25s;
 }
 
 .acordeon.open .trigger {
-    background-color: var(--green);
-    color: var(--white);
+    background-color: var(--accent);
+    color: var(--surface);
 }
 
 .acordeon .trigger h2 {
