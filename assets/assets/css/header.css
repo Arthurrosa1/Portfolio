@@ -4,7 +4,6 @@
     align-items: center;
     position: relative;
     padding-bottom: 1rem;
-    border-bottom: 1px solid var(--detail-top);
 }
 
 .header::after {
@@ -15,7 +14,7 @@
     right: 1rem;
     width: 2rem;
     height: 2rem;
-    background-color: var(--detail-top);
+    background-color: var(--accent);
     -webkit-mask: url('../img/points.png') no-repeat center / contain;
     mask: url('../img/points.png') no-repeat center / contain;
 }
@@ -25,8 +24,8 @@
     height: 200px;
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid var(--detail-top);
-    box-shadow: 0 0 0 6px rgba(239, 68, 68, .3);
+    border: 5px solid var(--accent);
+    box-shadow: 0 0 0 6px var(--accent-soft);
 }
 
 .header .title {
@@ -71,7 +70,7 @@
     width: 1rem;
     height: 1rem;
     margin-right: .5rem;
-    background-color: var(--detail-top);
+    background-color: var(--accent);
     -webkit-mask: url('../img/person.png') no-repeat center / contain;
     mask: url('../img/person.png') no-repeat center / contain;
 }
