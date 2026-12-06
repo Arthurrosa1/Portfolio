@@ -69,12 +69,14 @@
     {
       "name": "Sistema Marmoraria - Sistema web desenvolvido com TypeScript e Python",
       "url": "https://github.com/Arthurrosa1/SistemaMarmoraria",
-      "github": true
+      "github": true,
+      "banner": "assets/assets/img/marmorix.png"
     },
     {
       "name": "Jogo Detona Ralph - Jogo desenvolvido com HTML, CSS e JavaScript",
       "url": "https://github.com/Arthurrosa1/Jogo-Detona-Ralph",
-      "github": true
+      "github": true,
+      "banner": "assets/assets/img/detona.png"
     }
   ],
   "professionalExperience": [

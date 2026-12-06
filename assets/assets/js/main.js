@@ -72,7 +72,11 @@ function updatePortfolio(profileData) {
 
         return `
             <article class="project">
-                <div class="cover"><i class="${icon}"></i></div>
+                <div class="cover">
+                    ${project.banner
+                        ? `<img src="${escapeHTML(project.banner)}" alt="Banner do projeto ${escapeHTML(title)}" loading="lazy">`
+                        : `<i class="${icon}"></i>`}
+                </div>
                 <div class="body">
                     <h3>${escapeHTML(title)}</h3>
                     <p>${escapeHTML(description)}</p>
