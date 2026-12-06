@@ -7,6 +7,7 @@
     --footer-bg: #ffffff;
     --text: #ffffff;
     --text-muted: #dcfce7;
+    --detail-top: #ef4444;   /* detalhes do topo em vermelho */
 }
 
 * {
@@ -39,7 +40,7 @@ h3 {
     margin: 1rem;
     background-color: var(--surface);
     border: 1px solid var(--accent-soft);
-    border-top: 6px solid var(--accent);
+    border-top: 6px solid var(--detail-top);
     border-radius: 1rem;
     box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
 }
