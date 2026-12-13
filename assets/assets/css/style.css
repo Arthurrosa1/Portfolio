@@ -770,10 +770,10 @@ img {
 
 /* ---------- Contacts ---------- */
 .contacts {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 220px));
     justify-content: center;
-    gap: 3rem;
+    gap: 2rem;
 }
 
 .contact {

@@ -103,32 +103,17 @@
       "logo": "assets/assets/img/certs/estacio-simbolo.svg"
     },
     {
-      "name": "Análise e Desenvolvimento de Sistemas",
-      "issuer": "Estácio",
-      "year": "2025",
-      "url": "https://www.linkedin.com/in/arthurkalbuschrosa/",
-      "linkLabel": "Ver no LinkedIn",
-      "logo": "assets/assets/img/certs/estacio-simbolo.svg"
+      "name": "Inglês",
+      "issuer": "British and American English School",
+      "year": "2026",
+      "url": "https://drive.google.com/file/d/1ypsdS0IRTtmWbo1rtBZBrF6Cf_SN-Fg7/view?usp=sharing",
+      "logo": "assets/assets/img/certs/british-and-american.png"
     },
     {
-      "name": "HTML",
+      "name": "Git e GitHub",
       "issuer": "DIO",
-      "year": "2025",
-      "url": "https://lnkd.in/p/dUsKTZ-e",
-      "logo": "assets/assets/img/certs/dio.png"
-    },
-    {
-      "name": "CSS",
-      "issuer": "DIO",
-      "year": "2025",
-      "url": "https://lnkd.in/p/dQp7PzjJ",
-      "logo": "assets/assets/img/certs/dio.png"
-    },
-    {
-      "name": "JavaScript",
-      "issuer": "DIO",
-      "year": "2025",
-      "url": "https://lnkd.in/p/dnCcgFxx",
+      "year": "2026",
+      "url": "https://hermes.dio.me/certificates/SNQCEAGU.pdf",
       "logo": "assets/assets/img/certs/dio.png"
     },
     {
@@ -139,10 +124,32 @@
       "logo": "assets/assets/img/certs/dio.png"
     },
     {
-      "name": "Git e GitHub",
+      "name": "Análise e Desenvolvimento de Sistemas",
+      "issuer": "Estácio",
+      "year": "2025",
+      "url": "https://www.linkedin.com/in/arthurkalbuschrosa/",
+      "linkLabel": "Ver no LinkedIn",
+      "logo": "assets/assets/img/certs/estacio-simbolo.svg"
+    },
+    {
+      "name": "JavaScript",
       "issuer": "DIO",
-      "year": "2026",
-      "url": "https://hermes.dio.me/certificates/SNQCEAGU.pdf",
+      "year": "2025",
+      "url": "https://lnkd.in/p/dnCcgFxx",
+      "logo": "assets/assets/img/certs/dio.png"
+    },
+    {
+      "name": "CSS",
+      "issuer": "DIO",
+      "year": "2025",
+      "url": "https://lnkd.in/p/dQp7PzjJ",
+      "logo": "assets/assets/img/certs/dio.png"
+    },
+    {
+      "name": "HTML",
+      "issuer": "DIO",
+      "year": "2025",
+      "url": "https://lnkd.in/p/dUsKTZ-e",
       "logo": "assets/assets/img/certs/dio.png"
     }
   ]
