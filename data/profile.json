@@ -81,15 +81,49 @@
   ],
   "professionalExperience": [
     {
-      "name": "Desenvolvedor Full-stack - Defensoria Pública de SC",
+      "role": "Desenvolvedor Full-stack",
+      "company": "Defensoria Pública de Santa Catarina",
       "period": "2026 - Atual",
-      "description": "Desenvolvo e mantenho sistemas internos, atuando no front-end e no back-end: construo APIs, modelo e mantenho bancos de dados e implemento novas funcionalidades.",
+      "current": true,
+      "description": "Atuação full-stack no desenvolvimento e na manutenção de sistemas utilizados por defensores, servidores e pelo público, alcançando mais de 350 servidores da instituição. O principal destaque é o agendador online, uma demanda antiga da Defensoria que impacta diretamente a forma como o cidadão é atendido e facilita o acesso aos serviços. Participação também na criação da homepage interna e na manutenção do sistema Atos.",
+      "highlights": [
+        "Desenvolvimento do agendador online, ampliando o acesso do cidadão ao atendimento da Defensoria",
+        "Criação da homepage interna utilizada pelos servidores da instituição",
+        "Manutenção e evolução do sistema Atos",
+        "Construção de APIs em arquitetura de microsserviços com Laravel",
+        "Interfaces em React e TypeScript, com ambientes de desenvolvimento em Docker"
+      ],
+      "tags": [
+        "Laravel",
+        "PHP",
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "Docker",
+        "Git"
+      ],
       "logo": "assets/assets/img/experience/defensoria-sc.png"
     },
     {
-      "name": "Estagiário de TI - Prefeitura de São José",
+      "role": "Estagiário de TI",
+      "company": "Prefeitura de São José",
       "period": "2023 - 2025",
-      "description": "Atuei no desenvolvimento e na manutenção do site da Fundação Educacional Municipal em WordPress e participei da criação do novo site da Fundação com React, HTML, CSS e JavaScript.",
+      "description": "Estágio com foco no desenvolvimento web da Fundação Educacional Municipal de São José. Manutenção do site institucional em WordPress, que reunia informações, notícias e consulta de certificados para a comunidade. Participação na criação do novo site da Fundação, com responsabilidade por todo o front-end até a publicação. A experiência incluiu ainda projetos de inclusão digital e contribuiu muito para o desenvolvimento da comunicação.",
+      "highlights": [
+        "Manutenção do site em WordPress, com customização de temas, configuração de plugins e criação de páginas",
+        "Desenvolvimento de todo o front-end do novo site com React, HTML, CSS e JavaScript, publicado em produção",
+        "Organização de conteúdos como informações institucionais, notícias e consulta de certificados",
+        "Participação em projetos de inclusão digital voltados ao público 60+, auxiliando no uso do celular",
+        "Desenvolvimento da comunicação com a equipe e com o público atendido"
+      ],
+      "tags": [
+        "WordPress",
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Git"
+      ],
       "logo": "assets/assets/img/experience/prefeitura-sao-jose.png"
     }
   ],

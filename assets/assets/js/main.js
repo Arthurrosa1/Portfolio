@@ -92,19 +92,50 @@ function updatePortfolio(profileData) {
 }
 
 function updateProfessionalExperience(profileData) {
-    document.getElementById('profile.professionalExperience').innerHTML = profileData.professionalExperience
-        .map(experience => `
-            <li>
+    const container = document.getElementById('profile.professionalExperience')
+
+    container.innerHTML = profileData.professionalExperience
+        .map((experience, index) => `
+            <li class="${experience.current ? 'is-current' : ''}">
                 <div class="exp-head">
-                    ${experience.logo ? `<span class="exp-logo"><img src="${escapeHTML(experience.logo)}" alt=""></span>` : ''}
-                    <div>
-                        <h3>${escapeHTML(experience.name)}</h3>
-                        <span class="period">${escapeHTML(experience.period)}</span>
+                    ${experience.logo
+                        ? `<span class="exp-logo"><img src="${escapeHTML(experience.logo)}" alt="Logo ${escapeHTML(experience.company)}"></span>`
+                        : '<span class="exp-logo"><i class="ri-briefcase-4-line"></i></span>'}
+                    <div class="exp-title">
+                        <h3>${escapeHTML(experience.role)}</h3>
+                        <span class="company"><i class="ri-building-line"></i>${escapeHTML(experience.company)}</span>
                     </div>
+                    <span class="period">
+                        ${experience.current ? '<span class="pulse" aria-hidden="true"></span>' : '<i class="ri-calendar-line"></i>'}
+                        ${escapeHTML(experience.period)}
+                    </span>
                 </div>
-                <p>${escapeHTML(experience.description)}</p>
+                ${experience.description ? `<p class="exp-desc">${escapeHTML(experience.description)}</p>` : ''}
+                ${experience.highlights?.length ? `
+                    <button class="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-highlights-${index}">
+                        <i class="ri-add-line" aria-hidden="true"></i>
+                        <span>Ver detalhes</span>
+                    </button>
+                    <div class="exp-collapse" id="exp-highlights-${index}">
+                        <ul class="exp-highlights">
+                            ${experience.highlights.map(item => `<li><i class="ri-checkbox-circle-fill"></i><span>${escapeHTML(item)}</span></li>`).join('')}
+                        </ul>
+                    </div>` : ''}
+                ${experience.tags?.length ? `
+                    <ul class="tags exp-tags">
+                        ${experience.tags.map(tag => `<li>${escapeHTML(tag)}</li>`).join('')}
+                    </ul>` : ''}
             </li>
         `).join('')
+
+    container.addEventListener('click', (event) => {
+        const toggle = event.target.closest('.exp-toggle')
+        if (!toggle) return
+
+        const expanded = toggle.getAttribute('aria-expanded') === 'true'
+        toggle.setAttribute('aria-expanded', String(!expanded))
+        toggle.querySelector('span').textContent = expanded ? 'Ver detalhes' : 'Ocultar detalhes'
+    })
 }
 
 function setupMenu() {
